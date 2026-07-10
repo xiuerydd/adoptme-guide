@@ -20,6 +20,8 @@ const nav = [
   { href: "/pets", label: "Pet Care" },
   { href: "/trading", label: "Trading" },
   { href: "/earning", label: "Earning" },
+  { href: "/age-up", label: "Age Up" },
+  { href: "/strollers", label: "Strollers" },
 ];
 
 const siblings = [

@@ -3,7 +3,7 @@ const DOMAIN = "https://adoptme.robloxguides.xyz";
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     "", "/pets", "/trading", "/earning", "/houses", "/events",
-    "/minigames", "/pets-value", "/about", "/contact",
+    "/minigames", "/pets-value", "/age-up", "/strollers", "/about", "/contact",
     "/privacy", "/terms", "/cookie-policy",
   ];
   return paths.map((p) => ({
