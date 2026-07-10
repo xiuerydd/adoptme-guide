@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adoptme.robloxguides.xyz/sitemap.xml
